@@ -37,26 +37,32 @@ td{font-family:Consolas,monospace}td:first-child{font-family:inherit}th{color:va
 <div class="box"><h2>Dự kiến cuối ngày</h2><div id="dk"></div></div>
 <div class="box"><h2>Tin nhắn QC cộng dồn theo giờ · hôm nay vs KPI</h2><div id="chart"></div></div>
 <div class="box"><h2>Bảng số (hôm nay ↔ mốc)</h2><table id="bang"></table></div>
-<div class="sub" style="margin-top:14px">Chỉ tính khách MỚI nhắn từ quảng cáo trong ngày (từ 0h). Phản hồi = khách tự gõ ≥2 câu (không tính nút hỏi sẵn). GTSP = page gửi 2 ảnh gói (5tr + 7tr) trong hôm nay, gộp khách mới + khách cũ. Đơn = bảng H, page Xây Dựng. Trang tự tải lại 10 phút/lần.</div>
+<div class="sub" style="margin-top:14px">Chỉ tính khách MỚI nhắn từ quảng cáo trong ngày (từ 0h). Phản hồi = khách tự gõ ≥2 câu (không tính nút hỏi sẵn). Nghe khoảng giá = page đã gửi bước 2 (ghi âm học phí + «chi phí mình nói qua»). GTSP = page gửi 2 ảnh gói (5tr + 7tr) trong hôm nay, gộp khách mới + khách cũ. Đơn = bảng H, page Xây Dựng. Trang tự tải lại 10 phút/lần.</div>
 </div>
 <script>
-const D={"hom_nay": {"ngay": "2026-12-07", "cap_nhat": "07/12 21:20", "sp": 2450512.0, "cpm": 79706.99973978662, "tin_meta": 17.0, "sp_gio": {"0": 48881.0, "1": 39511.0, "2": 34822.0, "3": 27818.0, "4": 38076.0, "5": 123102.0, "6": 317504.0, "7": 281249.0, "8": 189108.0, "9": 119483.0, "10": 94233.0, "11": 58495.0, "12": 62831.0, "13": 63273.0, "14": 75627.0, "15": 190436.0, "16": 174456.0, "17": 95287.0, "18": 89476.0, "19": 106364.0, "20": 182411.0, "21": 38069.0}, "tin": 16, "gia_tin": 153157.0, "ph": 14, "gt": 7, "gt_moi": 4, "gt_cu": 3, "gt_xem": null, "che": 5, "im": 2, "phan_loai": {"C6": 5, "A": 2, "B2": 3, "C2": 2, "C1": 3, "C4": 1, "hoi_gia_chua_bg": 1, "bg_ghi_am": 7, "bg_moi": 11, "che_cu": 2}, "don": 1, "don_moi": 0, "don_cu": 1, "doanh_so": 6000000.0, "gio_tin": ["02:35", "03:04", "05:29", "06:21", "07:23", "07:53", "08:29", "09:06", "11:35", "14:03", "14:17", "15:26", "16:29", "16:32", "16:35", "17:51"]}, "moc": {"ngay": "2026-11-15", "nguon": "KPI anh chốt 07/12: phản hồi 73%, GTSP 58%, đơn 10%. Báo đỏ: phản hồi \u003c60%, GTSP \u003c45%, đơn \u003c6%, giá 1 tin > 95k (TB 23–25/11)", "sp": 2282648.0, "cpm": 141226.75245932068, "tin_meta": 17.0, "sp_gio": {"0": 29452.0, "1": 17905.0, "2": 18843.0, "3": 13549.0, "4": 27529.0, "5": 68219.0, "6": 133452.0, "7": 271828.0, "8": 227248.0, "9": 142467.0, "10": 93579.0, "11": 119471.0, "12": 173074.0, "13": 118898.0, "14": 106925.0, "15": 95870.0, "16": 71123.0, "17": 58770.0, "18": 61915.0, "19": 84358.0, "20": 105135.0, "21": 101001.0, "22": 85348.0, "23": 56689.0}, "tin": 13, "ph": 10, "gt": 6, "che": 0, "im": 0, "che_im_co": false, "don": 2, "don_moi": 1, "don_cu": 1, "doanh_so": 12000000.0, "gia_tin": 94788.73239436619, "kpi": {"ph": 0.73, "gt": 0.58, "don": 0.1}, "do": {"ph": 0.6, "gt": 0.45, "tin": 20, "don": 0.06}}, "chan_doan": [["MKT", "Tầng 1 · tin đắt 153k (mốc 95k) → sửa quảng cáo"], ["SALE", "Tầng 3 · GTSP 44% – 7 khách mới chỉ báo giá bằng ghi âm, chưa gửi 2 ảnh gói"]], "du_kien": {"tin": 17, "don": 1.1, "doanh_so": 6398120.910338216, "phan_tram_ngay": 94}, "nhip": 0.9377753381160827};
+const D={"hom_nay": {"ngay": "2026-12-07", "cap_nhat": "07/12 21:31", "sp": 2477604.0, "cpm": 79491.91478439425, "tin_meta": 17.0, "sp_gio": {"0": 48881.0, "1": 39511.0, "2": 34822.0, "3": 27818.0, "4": 38076.0, "5": 123102.0, "6": 317504.0, "7": 281249.0, "8": 189146.0, "9": 119483.0, "10": 94233.0, "11": 58495.0, "12": 63132.0, "13": 63273.0, "14": 75627.0, "15": 190452.0, "16": 174456.0, "17": 96230.0, "18": 89476.0, "19": 107241.0, "20": 183364.0, "21": 62033.0}, "tin": 16, "gia_tin": 154850.25, "ph": 14, "gt": 7, "gt_moi": 4, "gt_cu": 3, "gt_xem": null, "che": 5, "im": 2, "phan_loai": {"C6": 5, "A": 2, "B2": 3, "C2": 2, "C1": 3, "C4": 1, "b_gt": 4, "b_b0": 2, "b_b1_dung": 3, "b_b2_im": 2, "b_b2_che": 2, "b_b3_sale": 3, "hoi_gia_chua_bg": 1, "bg_ghi_am": 7, "bg_moi": 11, "che_cu": 2}, "don": 1, "don_moi": 0, "don_cu": 1, "doanh_so": 6000000.0, "gio_tin": ["02:35", "03:04", "05:29", "06:21", "07:23", "07:53", "08:29", "09:06", "11:35", "14:03", "14:17", "15:26", "16:29", "16:32", "16:35", "17:51"]}, "moc": {"ngay": "2026-11-15", "nguon": "KPI anh chốt 07/12: phản hồi 73%, GTSP 58%, đơn 10%. Báo đỏ: phản hồi \u003c60%, GTSP \u003c45%, đơn \u003c6%, giá 1 tin > 95k (TB 23–25/11)", "sp": 2282648.0, "cpm": 141226.75245932068, "tin_meta": 17.0, "sp_gio": {"0": 29452.0, "1": 17905.0, "2": 18843.0, "3": 13549.0, "4": 27529.0, "5": 68219.0, "6": 133452.0, "7": 271828.0, "8": 227248.0, "9": 142467.0, "10": 93579.0, "11": 119471.0, "12": 173074.0, "13": 118898.0, "14": 106925.0, "15": 95870.0, "16": 71123.0, "17": 58770.0, "18": 61915.0, "19": 84358.0, "20": 105135.0, "21": 101001.0, "22": 85348.0, "23": 56689.0}, "tin": 13, "ph": 10, "gt": 6, "che": 0, "im": 0, "che_im_co": false, "don": 2, "don_moi": 1, "don_cu": 1, "doanh_so": 12000000.0, "gia_tin": 94788.73239436619, "kpi": {"ph": 0.73, "gt": 0.58, "don": 0.1}, "do": {"ph": 0.6, "gt": 0.45, "tin": 20, "don": 0.06}}, "chan_doan": [["MKT", "Tầng 1 · tin đắt 155k (mốc 95k) → sửa quảng cáo"]], "du_kien": {"tin": 17, "don": 1.1, "doanh_so": 6398120.910338216, "phan_tram_ngay": 94}, "nhip": 0.9377753381160827};
 const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const k=v=>Math.round(v/1000).toLocaleString("vi-VN")+"k";
 const p=(a,b)=>b?Math.round(a*100/b)+"%":"–";
 const h=D.hom_nay,m=D.moc,nhip=D.nhip||1,kTin=m?m.tin*nhip:null;
-const NEON=["#00e5ff","#00ffa3","#9dff3a","#ffd400"];
+const NEON=["#00e5ff","#00ffa3","#c77dff","#9dff3a","#ffd400"];
 document.getElementById("sub").textContent=`Hôm nay ${h.ngay.split("-").reverse().join("/")} · mốc: ${m?m.ngay.split("-").reverse().join("/"):"CHƯA CHỌN"}`;
 document.getElementById("live").innerHTML=`<i></i>LIVE · ${e(h.cap_nhat)}`;
 // 4 tầng: tên, chú thích, số, tổng, KPI
 // 07/12 anh chốt KPI tỷ lệ (m.kpi) + ngưỡng ĐỎ (m.do); không có thì lấy theo ngày mốc
 const KP=m?(m.kpi||{ph:m.ph/m.tin,gt:m.gt/m.tin,don:m.don/m.tin}):null, DO=m&&m.do?m.do:null;
+const PL=h.phan_loai||{};
 const T=[["1. Tin nhắn QC","khách mới từ QC",h.tin,null,m?m.tin:null,"tin"],
  ["2. Phản hồi",`không phản hồi: ${h.tin-h.ph} khách`,h.ph,h.tin,KP?KP.ph:null,"ph"],
- ["3. Giới thiệu SP",h.gt_cu!=null?`mới ${h.gt_moi} + cũ ${h.gt_cu}${h.gt_xem!=null?" · đã xem "+h.gt_xem:""}`:"GTSP / báo giá",h.gt,h.tin,KP?KP.gt:null,"gt"],
- ["4. Đơn","bảng H",h.don,h.tin,KP?KP.don:null,"don"]];
+// 07/12 anh: tách Bước 2 (xâm lấn giá – 4 ghi âm) để thấy gãy ở khâu giá
+ ["3. Nghe khoảng giá",`dừng sau giá: ${(PL.b_b2_che||0)+(PL.b_b2_im||0)} khách`,PL.bg_moi||0,h.tin,null,"bg"],
+ ["4. Giới thiệu SP",h.gt_cu!=null?`mới ${h.gt_moi} + cũ ${h.gt_cu}${h.gt_xem!=null?" · đã xem "+h.gt_xem:""}`:"GTSP / báo giá",h.gt,h.tin,KP?KP.gt:null,"gt"],
+ ["5. Đơn","bảng H",h.don,h.tin,KP?KP.don:null,"don"]];
 const dkTin=D.du_kien?D.du_kien.tin:null;
-const so_kpi=(v,tong,kpi,i,key)=>{ if(kpi==null) return {dong:"Chưa có KPI",dau:"",ngan:"—",c:0};
+const so_kpi=(v,tong,kpi,i,key)=>{ if(key=="bg"){ // dừng sau khoảng giá ≥40% số khách nghe giá = GÃY GIÁ (đỏ)
+  const dg=(PL.b_b2_che||0)+(PL.b_b2_im||0), r=v?Math.round(dg*100/v):0, doo=v>=3&&r>=40;
+  return {dong:`dừng sau giá ${r}% · đỏ ≥40%`,dau:!v?"chưa tới bước 2":doo?`⚠ ĐỎ · GÃY GIÁ ${r}%`:`● dừng sau giá ${r}%`,ngan:(doo?"⚠ GÃY GIÁ ":"dừng ")+r+"%",c:doo?-1:0,do:doo}; }
+ if(kpi==null) return {dong:"Chưa có KPI",dau:"",ngan:"—",c:0};
  if(i==0){ // 07/12 anh: tầng 1 CHỈ hiện số tin; tin ĐẮT (giá 1 tin > mốc) thì báo đỏ
   const g=h.tin?h.gia_tin:0, gm=m.gia_tin, dat=h.tin>=3&&g>gm, ch=gm?Math.round((g/gm-1)*100):0;
   return {dong:`Giá 1 tin ${h.tin?k(g):"–"} · mốc ${k(gm)}`,dau:!h.tin?"chưa có tin":dat?`⚠ ĐỎ: tin đắt hơn mốc ${ch}%`:`● Giá tin ổn (rẻ hơn mốc ${-ch}%)`,
@@ -78,7 +84,7 @@ document.getElementById("tiles").innerHTML=
  tile("CPM",k(h.cpm),m?`mốc ${k(m.cpm)}`:"")+
  tile("Doanh số (bảng H)",(h.doanh_so/1e6).toFixed(1)+"tr",`${h.don} đơn`);
 // PHỄU 3D neon (màu B), nhãn bên phải (bố cục A)
-const W=720,H=530,TH=100,G=18,DAY=430,CX=225,rong=y=>DAY*(1-(y-26)/H);
+const W=720,H=530,TH=80,G=14,DAY=430,CX=225,rong=y=>DAY*(1-(y-26)/H);
 let svg=`<svg viewBox="0 -72 ${W} ${H+72}" width="100%" role="img" aria-label="Phễu 3D so với KPI"><defs>
 <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <pattern id="luoi" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#14233a" stroke-width="1"/></pattern>`;
@@ -91,8 +97,8 @@ R.forEach(r=>{const i=r.i,c=NEON[i],y0=40+i*(TH+G),y1=y0+TH,a=rong(y0)/2,b=rong(
  <path d="M${CX-a},${y0} L${CX-b},${y1} A${b},${rb} 0 0 0 ${CX+b},${y1} L${CX+a},${y0} A${a},${ra} 0 0 1 ${CX-a},${y0} Z" fill="url(#n${i})" stroke="${c}" stroke-width="1.2" stroke-opacity=".7"/>
  <ellipse cx="${CX}" cy="${y0}" rx="${a}" ry="${ra}" fill="${c}" fill-opacity=".1" stroke="${c}" stroke-width="2.2" filter="url(#glow)"/>
  <path d="M${CX-b},${y1} A${b},${rb} 0 0 0 ${CX+b},${y1}" fill="none" stroke="${c}" stroke-width="1.5" stroke-opacity=".8"/></g>`;chu+=`
- <text x="${CX}" y="${cy+2}" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="${i<3?26:19}" font-weight="700" filter="url(#glow)">${r.v}${r.tl?`<tspan fill="${c}" font-size="${i<3?18:14}"> · ${e(r.tl)}</tspan>`:""}</text>
- <text x="${CX}" y="${cy+24}" text-anchor="middle" fill="${c}" font-size="${i<3?13:11}">${i<3?e(r.s):""}</text>
+ <text x="${CX}" y="${cy+2}" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="${i<4?26:19}" font-weight="700" filter="url(#glow)">${r.v}${r.tl?`<tspan fill="${c}" font-size="${i<4?18:14}"> · ${e(r.tl)}</tspan>`:""}</text>
+ <text x="${CX}" y="${cy+24}" text-anchor="middle" fill="${c}" font-size="${i<4?13:11}">${i<4?e(r.s):""}</text>
  <line x1="${CX+(a+b)/2+8}" y1="${cy}" x2="458" y2="${cy}" stroke="${c}" stroke-width="1.5" stroke-dasharray="4 3" stroke-opacity=".8"/>
  <circle cx="458" cy="${cy}" r="4" fill="${c}" filter="url(#glow)"/>
  <text x="470" y="${cy-18}" fill="${c}" font-size="17" font-weight="800">${e(r.t)}</text>
@@ -100,16 +106,16 @@ R.forEach(r=>{const i=r.i,c=NEON[i],y0=40+i*(TH+G),y1=y0+TH,a=rong(y0)/2,b=rong(
  <text x="470" y="${cy+24}" fill="${mauDau}" font-size="15" font-weight="700">${e(r.dau)}</text>${r.phu?`<text x="470" y="${cy+44}" fill="#ffd400" font-size="13">${e(r.phu)}</text>`:""}`;});
 // 07/12 anh: CHỈ 1 hiệu ứng – LÀN GIÓ DỮ LIỆU (vệt sáng nét đứt chạy liên tục) thổi từ ngoài vào miệng phễu rồi chảy xuống tới đáy.
 // Số vệt chảy tới mỗi tầng đúng tỷ lệ thật (phản hồi / GTSP / đơn); màu vệt đổi theo tầng.
-const dong=(()=>{const N=30,tl=[1,h.tin?h.ph/h.tin:0,h.tin?h.gt/h.tin:0,h.tin?Math.min(1,h.don/h.tin):0],Y0=k=>40+k*(TH+G),YT=34,YB=H-4;
+const dong=(()=>{const N=30,tl=[1,h.tin?h.ph/h.tin:0,h.tin?(PL.bg_moi||0)/h.tin:0,h.tin?h.gt/h.tin:0,h.tin?Math.min(1,h.don/h.tin):0],Y0=k=>40+k*(TH+G),YT=34,YB=H-4;
  const rd=j=>{const x=Math.sin(j*12.9898+78.233)*43758.5453;return x-Math.floor(x);};
  let o=`<defs><linearGradient id="gio" gradientUnits="userSpaceOnUse" x1="0" y1="-72" x2="0" y2="${H}">
   <stop offset="0" stop-color="${NEON[0]}" stop-opacity=".2"/><stop offset="${(112/(H+72)).toFixed(3)}" stop-color="${NEON[0]}"/>`;
- for(let k=1;k<4;k++){const f=((Y0(k)+72)/(H+72)).toFixed(3);o+=`<stop offset="${f}" stop-color="${NEON[k-1]}"/><stop offset="${f}" stop-color="${NEON[k]}"/>`;}
+ for(let k=1;k<5;k++){const f=((Y0(k)+72)/(H+72)).toFixed(3);o+=`<stop offset="${f}" stop-color="${NEON[k-1]}"/><stop offset="${f}" stop-color="${NEON[k]}"/>`;}
  o+=`</linearGradient></defs><g pointer-events="none" fill="none" stroke="url(#gio)" stroke-linecap="round">`;
- for(let j=0;j<N;j++){const u=(j+.5)/N;let het=0;for(let k=1;k<4;k++)if(u<tl[k])het=k;
-  const yEnd=het==3?YB:Y0(het)+TH*(.5+rd(j+7)*.4), q=(rd(j)*2-1)*.8, ph=rd(j+3)*6.283, lac=.18+rd(j+5)*.2;
+ for(let j=0;j<N;j++){const u=(j+.5)/N;let het=0;for(let k=1;k<5;k++)if(u<tl[k])het=k;
+  const yEnd=het==4?YB:Y0(het)+TH*(.5+rd(j+7)*.4), q=(rd(j)*2-1)*.8, ph=rd(j+3)*6.283, lac=.18+rd(j+5)*.2;
   const s0=rd(j+300)<.5,sx=s0?-30+rd(j+301)*150:W*.38+rd(j+301)*W*.62,sy=-70+rd(j+302)*30;
-  const X=y=>CX+Math.max(-.92,Math.min(.92,q+lac*Math.sin(ph+(y-YT)/55)))*rong(y)/2*(het==3&&y>Y0(3)+TH?Math.max(.05,1-(y-Y0(3)-TH)/12):1);
+  const X=y=>CX+Math.max(-.92,Math.min(.92,q+lac*Math.sin(ph+(y-YT)/55)))*rong(y)/2*(het==4&&y>Y0(4)+TH?Math.max(.05,1-(y-Y0(4)-TH)/12):1);
   let d=`M${sx.toFixed(1)},${sy.toFixed(1)} Q${(sx*.35+X(YT)*.65).toFixed(1)},${(sy+8).toFixed(1)} ${X(YT).toFixed(1)},${YT}`;
   for(let y=YT+8;y<=yEnd;y+=8)d+=` L${X(y).toFixed(1)},${y.toFixed(1)}`;
   // 07/12 anh: vệt mờ hơn, ngắn hơn; xen kẽ vệt nét (sáng, có glow) và vệt mờ (nhạt, không glow)
@@ -117,7 +123,7 @@ const dong=(()=>{const N=30,tl=[1,h.tin?h.ph/h.tin:0,h.tin?h.gt/h.tin:0,h.tin?Ma
   o+=`<path d="${d}" stroke-opacity=".04" stroke-width="1"/><path d="${d}" stroke-width="${w}" stroke-opacity="${(net?.55+rd(j+370)*.2:.18+rd(j+370)*.17).toFixed(2)}" stroke-dasharray="${dash} ${gap}" ${net?'filter="url(#glow)"':""}><animate attributeName="stroke-dashoffset" from="0" to="${-(+dash+ +gap)*3}" dur="${du}s" repeatCount="indefinite"/></path>`;}
  return o+"</g>";})();
 document.getElementById("phieu").innerHTML=svg+dong+chu+"</svg>"
- +`<div class="nhanh" style="margin-top:8px">• Tỷ lệ tầng 2–4 tính trên TỔNG tin nhắn QC. ${m?e(m.nguon||("KPI: ngày "+m.ngay)):"Chưa có KPI."}</div>`
+ +`<div class="nhanh" style="margin-top:8px">• Tỷ lệ tầng 2–5 tính trên TỔNG tin nhắn QC. ${m?e(m.nguon||("KPI: ngày "+m.ngay)):"Chưa có KPI."}</div>`
  +(()=>{const L=h.phan_loai||{},g=x=>L[x]||0,dg=(tag,c,txt,v)=>v?`<div class="dg"><i class="${c}">${tag}</i>${txt}: <b>${v}</b></div>`:"";
   return `<div class="do">⚠ CHÊ GIÁ / KẸT TIỀN: <b>${h.che}</b> khách <span>(mới ${h.che-g("che_cu")} + cũ ${g("che_cu")}) · không phản hồi sau báo giá: ${h.im} khách mới</span></div>`;})()
  +`<div class="nhanh">• Đơn khách mới <b>${h.don_moi}</b> · khách cũ <b>${h.don_cu}</b> (bảng H, page Xây Dựng)</div>`
